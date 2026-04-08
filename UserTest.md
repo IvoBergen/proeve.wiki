@@ -6,9 +6,9 @@
 
 ---
 
-## 🧪 User Test: Chanti Linscheer
+## User Test: Chanti Linscheer
 
-### 🎮 Player Movement
+### Player Movement
 - **Vind je de besturing duidelijk?**  
   Ja, alleen spatie voor interacties is een beetje onduidelijk.
 
@@ -38,9 +38,9 @@
 
 ---
 
-## 🧪 User Test: Calvin SB2B
+## User Test: Calvin SB2B
 
-### 🎮 Player Movement
+### Player Movement
 - **Vind je de besturing duidelijk?**  
   Ja.
 
@@ -55,7 +55,7 @@
 
 ---
 
-### 💬 Dialog System
+### Dialog System
 - **Wat vind je van de positie van de dialog?**  
   Mag kleiner.
 
@@ -70,7 +70,7 @@
 
 ---
 
-### 🔄 Interaction System
+### Interaction System
 - **Vind je het activeren van de dialog duidelijk?**  
   Ja.
 
@@ -82,30 +82,30 @@
 
 ---
 
-## 📌 User Stories (na playtests)
+##  User Stories (na playtests)
 
-### 🎮 Movement Systeem
+###  Movement Systeem
 
 - **User Story:**  
   Als speler wil ik dat de beweging vloeiend en responsief aanvoelt, zodat ik geen glitchy ervaring heb.  
-  **Prioriteit:** 🔴 Hoog
+  **Prioriteit:** Hoog
 
 - **User Story:**  
   Als speler wil ik kunnen rennen, zodat ik sneller kan navigeren in de gamewereld.  
-  **Prioriteit:** 🟡 Midden
+  **Prioriteit:** laag
 
 - **User Story:**  
   Als speler wil ik dat de camera Y-rotatie sneller reageert, zodat ik makkelijk kan rondkijken.  
-  **Prioriteit:** 🟡 Midden
+  **Prioriteit:** Midden
 
 ---
 
-### 💬 UI & Dialog
+### UI & Dialog
 
 - **User Story:**  
   Als speler wil ik dat de dialog UI kleiner en logisch gepositioneerd is, zodat het niet te veel schermruimte inneemt.  
-  **Prioriteit:** 🟡 Laag-Midden
+  **Prioriteit:**  Laag-Midden
 
 - **User Story:**  
   Als speler wil ik duidelijk zien hoe ik dialog activeer, zodat er geen verwarring ontstaat bij interacties.  
-  **Prioriteit:** 🔴 Hoog
+  **Prioriteit:** Hoog
