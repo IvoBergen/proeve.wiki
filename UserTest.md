@@ -348,3 +348,122 @@ ________________________________________
 •	Zijn er nog algemene verbeterpunten of dingen die je anders zou willen zien in het spel?
 duidelijker raad pagina 
 
+## UserTest Calvin Kop
+
+ Eerste indruk
+•	Wat was je eerste indruk van het spel? 
+Beter toen ik het eerst speelde er was meer de een block
+•	Wat dacht je dat je moest doen toen je begon? 
+Van hoe ik eruit kon gaan dus de kamer
+
+
+________________________________________
+ Controls & Tutorial
+•	Waren de controls duidelijk uitgelegd? 
+Ja het waren de basic controlls
+•	Wat was onduidelijk of ontbrak? 
+De gambeling was een beetje onduidelijk
+•	Hoe zou je de uitleg verbeteren? 
+Niet fake gambeling erin zetten
+
+________________________________________
+ Main Menu
+•	Vind je het main menu overzichtelijk? 
+Ja 
+•	Kon je snel vinden wat je zocht? 
+ja
+
+________________________________________
+ Doel van het spel
+•	Was het duidelijk wat je doel is? 
+Niet echt want ik moest blijkbaar papieren vinden kwam ik pas bij het eind mee achter
+
+•	Zo nee: wat miste er? 
+Er boven
+
+•	Wanneer werd het voor jou wél duidelijk (indien van toepassing)? 
+Toen ik pas bij het eind was
+________________________________________
+Clipboard
+•	Vond je het goed dat de aanwijzingen werden opgeslagen op het klembord? 
+Ik keek er niet naar
+•	Was het duidelijk dat je de pagina kon omslaan naar het gok-systeem? 
+Controls niet maar dat dat het like geen gok ding was was wel jammer
+
+________________________________________
+ Guess System
+•	Begrijp je hoe het guess system werkt? 
+nee
+•	Zou je een extra bevestiging willen?
+(bijv. “Weet je zeker dat je dit schip wilt raden?”) 
+ja
+•	Wat vond je moeilijk of verwarrend? 
+Eigelijk in me playtest wis tik niet da tik moest guesen
+
+•	Wat vond je leuk eraan? 
+Niet veel
+
+•	Wat zou je veranderen? 
+Het iets duidelijker maken dus dat de controllers duidelijk zijn van die TAB ding en er uitleg mee geven
+________________________________________
+ Pause Menu
+•	Was het pause menu logisch en makkelijk te gebruiken? 
+ja
+•	Mis je opties?
+(bijv. settings, sensitivity, etc.) 
+•	graphics
+
+
+________________________________________
+ Audio
+•	Welke rol zou audio volgens jou moeten spelen in dit spel? 
+Ik hoorde bijna geen geluid
+•	Zou je liever: 
+o	subtiele achtergrondmuziek 
+o	spannende muziek () + dit
+o	of minimale audio
+hebben? 
+
+•	Wat voor soort sound effects zouden volgens jou goed passen? 
+buttons
+
+________________________________________
+ Algemene ervaring
+•	Wat vond je het leukste onderdeel? 
+Mini games
+
+•	Wat vond je het minst leuk? 
+De gokken
+
+•	Zou je dit spel spelen als het af is? Waarom wel/niet? 
+Dat wee tik nog niet nu valt er nog niet echt veel te beleven 
+________________________________________
+ Art
+•	De dingen die een kleur hebben (textures): lijkt het op PS1-stijl? 
+beetje
+•	Voelt het als de binnenkant van een schip? 
+Alles behalve
+•	Voelt de scaling goed? 
+Nog niet
+•	Wat vind je van het kleurenpalet? 
+Ja prima
+
+________________________________________
+ Mini-games
+•	Wat vond je van de chef minigame? 
+Ja prima was niet eerst wat ik moest doen ff
+•	Wat vond je van de draadjes puzzel? 
+Among us
+
+•	Wat vond je van de sticky note minigame? 
+Niet gedaan
+•	Wat vond je van de keycard game? 
+Ik wist niet dat een game was
+
+________________________________________
+ Algemene verbeterpunten
+•	Zijn er nog algemene verbeterpunten of dingen die je anders zou willen zien in het spel?
+Meer story en gameplay
+
+
+
