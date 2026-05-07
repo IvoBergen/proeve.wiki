@@ -236,7 +236,7 @@ Deze user stories helpen bij het gestructureerd doorontwikkelen van het project 
 **Datum:** 06-05-2026  
 
 
-##userTest: Nadine Couvée
+## userTest: Nadine Couvée
 
 Eerste indruk
 •	Wat was je eerste indruk van het spel? 
@@ -326,25 +326,25 @@ Misschien, ben niet zo fan van de marine.
 ________________________________________
  Art
 •	De dingen die een kleur hebben (textures): lijkt het op PS1-stijl? 
-
+ik vind de kleuren leuk 
 •	Voelt het als de binnenkant van een schip? 
-
+ja 
 •	Voelt de scaling goed? 
-
+ja prima
 •	Wat vind je van het kleurenpalet? 
 Ik vind de charaters heel leuk
 ________________________________________
-🧩 Mini-games
+Mini-games
 •	Wat vond je van de chef minigame? 
-ik vond het in het begin onduidelijk 
+ik vond het in het begin onduidelijk maar na het lezen van de uitleg vond ik het wel duidelijk
 •	Wat vond je van de draadjes puzzel? 
-
+ik vond hem moeilijk ook omdat ik weining tijd had
 •	Wat vond je van de sticky note minigame? 
-
+wel leuk
 •	Wat vond je van de keycard game? 
 ik vond het een beetje onduidelijk hoe ik hem open maak
 ________________________________________
-🛠️ Algemene verbeterpunten
+ Algemene verbeterpunten
 •	Zijn er nog algemene verbeterpunten of dingen die je anders zou willen zien in het spel?
-
+duidelijker raad pagina 
 
