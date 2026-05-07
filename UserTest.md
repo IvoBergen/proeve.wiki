@@ -230,3 +230,121 @@ Deze user stories helpen bij het gestructureerd doorontwikkelen van het project 
 - **User Story:**  
   Als speler wil ik dat de UI er afgewerkt uitziet, zodat de game niet “beta” aanvoelt.  
   **Prioriteit:** Midden
+
+# Iteratie 3 – Playtests
+
+**Datum:** 06-05-2026  
+
+
+##userTest: Nadine Couvée
+
+Eerste indruk
+•	Wat was je eerste indruk van het spel? 
+Opvallende textures, kleuren passen goed bij elkaar en de controls zijn makkelijk te begrijpen.
+•	Wat dacht je dat je moest doen toen je begon? 
+Met de NPCS praten en die gaven mij een quest dus dat was duidelijk.
+
+________________________________________
+ Controls & Tutorial
+•	Waren de controls duidelijk uitgelegd? 
+Ja. WASD universeel voor lopen. Ik had wel de neiging om shift in te drukken voor rennen maar die feature zat er helemaal niet in.
+•	Wat was onduidelijk of ontbrak? 
+Wat er op clipboard stond, wat je moest doen op het clipboard en waar de timer voor was.
+
+•	Hoe zou je de uitleg verbeteren? 
+Betere font en grammatica. Misschien een checklist als je iets af hebt gemaakt in de quest?
+________________________________________
+ Main Menu
+•	Vind je het main menu overzichtelijk? 
+De Font. De title van de game mag duidelijker.
+•	Kon je snel vinden wat je zocht? 
+Ja. Er mocht wel een indicator komen boven de NPC.
+
+________________________________________
+ Doel van het spel
+•	Was het duidelijk wat je doel is? 
+Ja. Elke keer een Andere quest afmaken maar de vijandschepen dat snapte ik niet.
+•	Zo nee: wat miste er? 
+Verhaallijn voor de vijandschepen?
+
+•	Wanneer werd het voor jou wél duidelijk (indien van toepassing)? \
+nooit
+
+________________________________________
+Clipboard
+•	Vond je het goed dat de aanwijzingen werden opgeslagen op het klembord? 
+Ja. Maar mag duidelijker aangetoond worde met een goede font.
+•	Was het duidelijk dat je de pagina kon omslaan naar het gok-systeem? 
+Nee ik vond het niet duidelijk
+
+________________________________________
+ Guess System
+•	Begrijp je hoe het guess system werkt? 
+Nee
+•	Zou je een extra bevestiging willen?
+(bijv. “Weet je zeker dat je dit schip wilt raden?”) 
+Weer een pijltje of iets die je keuze highlight.
+
+•	Wat vond je moeilijk of verwarrend? 
+De quests.
+•	Wat vond je leuk eraan? 
+Leuke minigames
+
+•	Wat zou je veranderen? 
+De moeilijkheidsgraad van sommige minigames anders doe je te lang over binnen de tijd.
+
+________________________________________
+Pause Menu
+•	Was het pause menu logisch en makkelijk te gebruiken? 
+Ja? Niet gebruikt volgens mij
+•	Mis je opties?
+(bijv. settings, sensitivity, etc.) 
+Muziek setting.
+________________________________________
+ Audio
+•	Welke rol zou audio volgens jou moeten spelen in dit spel? 
+Meer achtergrond muziek.
+
+•	Zou je liever: 
+o	subtiele achtergrondmuziek 
+o	spannende muziek 
+o	of minimale audio
+hebben? 
+
+Subtiele achtergrond muziek.
+
+•	Wat voor soort sound effects zouden volgens jou goed passen? 
+Loop sound effects.
+________________________________________
+ Algemene ervaring
+•	Wat vond je het leukste onderdeel? 
+De charaters 
+•	Wat vond je het minst leuk? 
+de onduidelijkheid van het guess system
+•	Zou je dit spel spelen als het af is? Waarom wel/niet? 
+Misschien, ben niet zo fan van de marine.
+________________________________________
+ Art
+•	De dingen die een kleur hebben (textures): lijkt het op PS1-stijl? 
+
+•	Voelt het als de binnenkant van een schip? 
+
+•	Voelt de scaling goed? 
+
+•	Wat vind je van het kleurenpalet? 
+Ik vind de charaters heel leuk
+________________________________________
+🧩 Mini-games
+•	Wat vond je van de chef minigame? 
+ik vond het in het begin onduidelijk 
+•	Wat vond je van de draadjes puzzel? 
+
+•	Wat vond je van de sticky note minigame? 
+
+•	Wat vond je van de keycard game? 
+ik vond het een beetje onduidelijk hoe ik hem open maak
+________________________________________
+🛠️ Algemene verbeterpunten
+•	Zijn er nog algemene verbeterpunten of dingen die je anders zou willen zien in het spel?
+
+
