@@ -450,151 +450,6 @@ https://github.com/user-attachments/assets/4419eb59-69fb-4941-ba63-b9d9013b606c
 - **Heb je nog andere feedback of ideeën?**  
   Succes met het project!
 
-## User Stories (na iteratie 2)
-
-### Camera
-
-- **User Story:**  
-  Als speler wil ik de camera sensitivity kunnen aanpassen, zodat de camera niet te sloom aanvoelt.  
-  **Prioriteit:** Midden
-
-- **User Story:**  
-  Als speler wil ik een stabiele camera zonder shakiness, zodat de game comfortabel speelbaar is.  
-  **Prioriteit:** Hoog
-
-### Input System
-
-- **User Story:**  
-  Als speler wil ik dat controls duidelijk zichtbaar zijn, zodat ik meteen weet wat ik moet doen.  
-  **Prioriteit:** Hoog
-
-
-### Dialog System
-
-- **User Story:**  
-  Als speler wil ik door dialog opties kunnen navigeren met toetsen (bijv. A/D of pijltjes), zodat het sneller en intuïtiever werkt.  
-  **Prioriteit:** Midden
-
-- **User Story:**  
-  Als speler wil ik dat dialog tekst duidelijk onderscheid maakt tussen sprekers, zodat ik beter begrijp wie wat zegt.  
-  **Prioriteit:** Midden
-
-
-### UI / Feedback
-
-- **User Story:**  
-  Als speler wil ik dat de UI er afgewerkt uitziet, zodat de game niet “beta” aanvoelt.  
-  **Prioriteit:** Midden
-
-## UserTest Tom de Jong
-
-https://github.com/user-attachments/assets/73b355c4-896d-411b-924d-2fe6d832d47a
-
-https://github.com/user-attachments/assets/4419eb59-69fb-4941-ba63-b9d9013b606c
-
-### Eerste indruk
-- **Wat was je eerste indruk van het spel?**  
-  Mooie graphics.
-
-- **Wat dacht je dat je moest doen toen je begon?**  
-  Ik had geen idee wat ik moest doen.
-
-
-### Controls & Tutorial
-- **Waren de controls duidelijk uitgelegd?**  
-  Ja, in het menu kan je de controls vinden.
-
-- **Wat was onduidelijk of ontbrak?**  
-  Uitleg en een storyline.
-
-- **Hoe zou je de uitleg verbeteren?**  
-  Elke sectie die je binnenloopt een tekstbox geven.
-
-
-### Main Menu
-- **Vind je het main menu overzichtelijk?**  
-  Ja, en mooi lettertype.
-
-- **Kon je snel vinden wat je zocht?**  
-  Ja.
-
-
-### Doel van het spel
-- **Was het duidelijk wat je doel is?**  
-  Half. Ik kon niet echt een schip vinden, het leken meer op dozen en er was nog geen vlag.
-
-- **Zo nee: wat miste er?**  
-  Een duidelijkere herkenning van de schepen en een vlag.
-
-- **Wanneer werd het voor jou wél duidelijk?**  
-  Toen ik met Chef Willem een interactie deed.
-
-
-### Guess System
-- **Begrijp je hoe het guess system werkt?**  
-  Nee.
-
-- **Wat vond je moeilijk of verwarrend?**  
-  De vlag vinden.
-
-- **Wat vond je leuk eraan?**  
-  Het ontdekken van de map.
-
-- **Wat zou je veranderen?**  
-  Een duidelijke vlag toevoegen.
-
-
-### Pause Menu
-- **Was het pause menu logisch en makkelijk te gebruiken?**  
-  Ja.
-
-- **Mis je opties? (bijv. settings, sensitivity, etc.)**  
-  Graphics- en FPS-settings zouden handig zijn.
-
-
-### Audio
-- **Zou je sound effects of muziek willen?**  
-  Ja.
-
-- **Wat voor soort audio past volgens jou bij dit spel?**  
-  Audio met een 8-bit effect.
-
-
-### Algemene ervaring
-- **Wat vond je het leukste onderdeel?**  
-  De graphics.
-
-- **Wat vond je het minst leuk?**  
-  Dat ik steeds vastliep in muren of objecten.
-
-- **Zou je dit spel spelen als het af is? Waarom wel/niet?**  
-  Wel, omdat het interessant lijkt en erg leuk kan worden als de bugs weg zijn.
-
-
-### Art
-- **De dingen die een kleur hebben (textures), lijkt het op PS1?**  
-  Ja, een beetje.
-
-- **Voelt het als een binnenkant van een schip?**  
-  Nee.
-
-- **Voelt de scaling goed? Van persoon tot ruimtes? Wat kan er nog toegevoegd of veranderd worden qua art?**  
-  Ik voelde me heel erg klein.
-
-- **Wat vind je van het water effect?**  
-  Niet gezien of niet aanwezig.
-
-- **Wat vind je van het filter effect op de camera?**  
-  Heel mooi.
-
-- **Wat vind je van de characters in het schip?**  
-  Daar zou meer verschil in kunnen zitten.
-
-
-### Afsluiting
-- **Heb je nog andere feedback of ideeën?**  
-  Succes met het project!
-
 Mr van abel (hij wou liever anoniem blijven) 
  
 
@@ -711,7 +566,6 @@ https://github.com/user-attachments/assets/feee1c64-503f-4756-873f-1dff0bf1c61a
   Een monster toevoegen voor meer shock value zou ook leuk zijn, misschien zelfs weapons.  
   Verder zie ik veel potentieel.
 
-
 14-04-2026 
 
 ## user Test Bo 
@@ -823,6 +677,42 @@ https://github.com/user-attachments/assets/2cb0db2c-b1b6-4239-b63f-c13724150f43
 ### Afsluiting
 - **Heb je nog andere feedback of ideeën?**  
   Nee.
+
+## User Stories (na iteratie 2)
+
+### Camera
+
+- **User Story:**  
+  Als speler wil ik de camera sensitivity kunnen aanpassen, zodat de camera niet te sloom aanvoelt.  
+  **Prioriteit:** Midden
+
+- **User Story:**  
+  Als speler wil ik een stabiele camera zonder shakiness, zodat de game comfortabel speelbaar is.  
+  **Prioriteit:** Hoog
+
+### Input System
+
+- **User Story:**  
+  Als speler wil ik dat controls duidelijk zichtbaar zijn, zodat ik meteen weet wat ik moet doen.  
+  **Prioriteit:** Hoog
+
+
+### Dialog System
+
+- **User Story:**  
+  Als speler wil ik door dialog opties kunnen navigeren met toetsen (bijv. A/D of pijltjes), zodat het sneller en intuïtiever werkt.  
+  **Prioriteit:** Midden
+
+- **User Story:**  
+  Als speler wil ik dat dialog tekst duidelijk onderscheid maakt tussen sprekers, zodat ik beter begrijp wie wat zegt.  
+  **Prioriteit:** Midden
+
+
+### UI / Feedback
+
+- **User Story:**  
+  Als speler wil ik dat de UI er afgewerkt uitziet, zodat de game niet “beta” aanvoelt.  
+  **Prioriteit:** Midden
 
 # Iteratie 3 – Playtests
 
