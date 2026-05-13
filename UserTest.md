@@ -722,6 +722,9 @@ https://github.com/user-attachments/assets/2cb0db2c-b1b6-4239-b63f-c13724150f43
 ## userTest: Nadine Couvée
 
 
+https://github.com/user-attachments/assets/55ca6f02-e65a-4648-b2c0-4db3dce18fa7
+
+
 
 Eerste indruk
 •	Wat was je eerste indruk van het spel? 
@@ -834,6 +837,11 @@ ________________________________________
 duidelijker raad pagina 
 
 ## UserTest Calvin Kop
+
+
+https://github.com/user-attachments/assets/4f19ac12-a506-4be4-b13d-8c342c526d50
+
+
 
  Eerste indruk
 •	Wat was je eerste indruk van het spel? 
