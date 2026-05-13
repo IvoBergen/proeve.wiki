@@ -456,7 +456,10 @@ Mr van abel (hij wou liever anoniem blijven)
 https://github.com/user-attachments/assets/4f81a9d6-8f93-47cc-8dc9-19436cd9a65b
 
 
-https://github.com/user-attachments/assets/feee1c64-503f-4756-873f-1dff0bf1c61a
+
+https://github.com/user-attachments/assets/8957295a-117f-49ef-afc5-b89bd61df0c9
+
+
 
 
 
@@ -966,6 +969,9 @@ User Test Luuk gullewijk
 **Naam:** Luuk  
 
 
+https://github.com/user-attachments/assets/5ebaf0cb-760f-4d35-8b8b-5e92e9eeee22
+
+
 
 ---
 
@@ -1122,6 +1128,344 @@ User Test Luuk gullewijk
 ### Algemene verbeterpunten
 - **Zijn er nog dingen die je anders zou willen zien in het spel?**  
   Niet ingevuld.
+
+User Test Delysha 
+
+
+
+https://github.com/user-attachments/assets/beb63dd0-fc4f-4873-b852-b87f2f4b18f6
+
+
+
+
+### 11-05-2026  
+**Naam:** Delysha Orsel  
+
+---
+
+### Eerste indruk
+- **Wat was je eerste indruk van het spel?**  
+  Verwarrend en de kleuren vond ik gek.
+
+- **Wat dacht je dat je moest doen toen je begon?**  
+  Met mensen praten en achterkomen hoe ik de vijand vindt.
+
+---
+
+### Controls & Tutorial
+- **Waren de controls duidelijk uitgelegd?**  
+  Ja.
+
+- **Wat was onduidelijk of ontbrak?**  
+  Het pasje was heel vaag te bewegen en je zag niet goed hoe het moest.
+
+- **Hoe zou je de uitleg verbeteren?**  
+  Niet nodig, was goed.
+
+---
+
+### Main Menu
+- **Vind je het main menu overzichtelijk?**  
+  Ja.
+
+- **Kon je snel vinden wat je zocht?**  
+  Ja.
+
+---
+
+### Doel van het spel
+- **Was het duidelijk wat je doel is?**  
+  Ja.
+
+- **Zo nee: wat miste er?**  
+  Alleen de laatste minigame.
+
+- **Wanneer werd het voor jou wél duidelijk?**  
+  Toen ik de chef moest helpen met snijden.
+
+---
+
+### Clipboard
+- **Vond je het goed dat de aanwijzingen worden opgeslagen op het klembord?**  
+  Ja, zeker. Het was heel fijn.
+
+- **Was het duidelijk dat je de pagina kon omslaan naar het gok-systeem?**  
+  Ja, goed uitgelegd.
+
+---
+
+### Guess System
+- **Begrijp je hoe het guess system werkt?**  
+  Ja, was makkelijk.
+
+- **Wat vind je van het guess system?**  
+  Leuk.
+
+- **Zou je een extra bevestiging willen (bijv. “Weet je zeker dat je dit schip wilt raden?”)?**  
+  Ja.
+
+- **Wat was onduidelijk of verwarrend?**  
+  Niets.
+
+- **Wat vond je leuk eraan?**  
+  De verschillende minigames.
+
+- **Wat zou je veranderen?**  
+  De kleur.
+
+---
+
+### Pause Menu
+- **Was het pause menu logisch en makkelijk te gebruiken?**  
+  Ja, zeker.
+
+- **Mis je opties (bijv. settings, sensitivity, etc.)?**  
+  Nee.
+
+---
+
+### Audio
+- **Welke rol zou audio moeten spelen in dit spel?**  
+  Spanning.
+
+- **Welke soort muziek past het best?**  
+  Spannende muziek.
+
+- **Wat voor sound effects passen goed?**  
+  Niet ingevuld.
+
+---
+
+### Dialoog
+- **Wat vind je van de dialogen in het spel?**  
+  Mooi.
+
+- **Zijn de dialogen duidelijk en begrijpelijk?**  
+  Ja.
+
+- **Helpen de dialogen je om het spel te begrijpen?**  
+  Ja.
+
+- **Voelen de dialogen natuurlijk of geforceerd aan?**  
+  Natuurlijk.
+
+- **Wat miste je in de dialogen?**  
+  Niets.
+
+- **Wat zou je verbeteren aan de dialogen?**  
+  Niets.
+
+---
+
+### Algemene ervaring
+- **Wat vond je het leukste onderdeel?**  
+  Alles.
+
+- **Wat vond je het minst leuk?**  
+  Niets.
+
+- **Zou je dit spel spelen als het af is? Waarom wel/niet?**  
+  Ja, omdat ik het interessant vind.
+
+---
+
+### Duidelijkheid van het spel
+- **Vind je het spel duidelijk in het algemeen?**  
+  Ja.
+
+- **Waar raakte je eventueel de draad kwijt?**  
+  Bij het pasje.
+
+---
+
+### Art
+- **Lijkt de visuele stijl op PS1?**  
+  Ja.
+
+- **Voelt het als de binnenkant van een schip?**  
+  Ja.
+
+- **Voelt de scaling goed?**  
+  Ja.
+
+- **Wat vind je van het kleurenpalet?**  
+  Middelmatig, kan mooier.
+
+---
+
+### Algemene verbeterpunten
+- **Zijn er nog dingen die je anders zou willen zien in het spel?**  
+  Nee.
+
+UserTest Dragan 
+
+
+https://github.com/user-attachments/assets/b06bc776-af0b-4edf-b3f6-de0bd8090853
+
+
+
+### 11-05-2026  
+**Naam:** Dragan  
+**Opmerking:** Persoon wilde niet opgenomen worden  
+
+---
+
+### Eerste indruk
+- **Wat was je eerste indruk van het spel?**  
+  Leuke retro graphics, stijl is eenduidig. Het voelde wel fel aan (lighting?).  
+  Ik wist niet wat voor soort spel het zou zijn.
+
+- **Wat dacht je dat je moest doen toen je begon?**  
+  De brug en kapitein vinden.
+
+---
+
+### Controls & Tutorial
+- **Waren de controls duidelijk uitgelegd?**  
+  Ja, in het bedieningsscherm wel.  
+  Tijdens het spel waren er duidelijke hints zoals “E to interact”.
+
+- **Wat was onduidelijk of ontbrak?**  
+  Soms moest je op Enter drukken in plaats van E.
+
+- **Hoe zou je de uitleg verbeteren?**  
+  Bij tab-raden duidelijk aangeven dat het Enter is.  
+  Misschien Enter of Space expliciet tonen.
+
+---
+
+### Main Menu
+- **Vind je het main menu overzichtelijk?**  
+  Ja.
+
+- **Kon je snel vinden wat je zocht?**  
+  Ja, alles was snel te vinden.
+
+---
+
+### Doel van het spel
+- **Was het duidelijk wat je doel is?**  
+  Niet helemaal. Wel de korte termijn doelen, maar niet het grotere doel.
+
+- **Zo nee: wat miste er?**  
+  Een duidelijker overall doel van het spel.
+
+- **Wanneer werd het voor jou wél duidelijk?**  
+  Na de uitleg van de kapitein.
+
+---
+
+### Clipboard
+- **Vond je het goed dat aanwijzingen worden opgeslagen op het klembord?**  
+  Ja, dat is fijn.
+
+- **Was het duidelijk dat je de pagina kon omslaan naar het gok-systeem?**  
+  Ja, stond duidelijk aangegeven.
+
+---
+
+### Guess System
+- **Begrijp je hoe het guess system werkt?**  
+  Ja, alleen de Enter vs E was verwarrend.
+
+- **Wat vind je van het guess system?**  
+  Goede manier om het level te voltooien.
+
+- **Zou je een extra bevestiging willen?**  
+  Ja, maar kan soms ook irritant zijn.
+
+- **Wat was onduidelijk of verwarrend?**  
+  Overlap in controls.
+
+- **Wat vond je leuk eraan?**  
+  Het ontdekken van de omgeving en het achterhalen van het doel.
+
+- **Wat zou je veranderen?**  
+  Zie eerdere opmerkingen over controls.
+
+---
+
+### Pause Menu
+- **Was het pause menu logisch en makkelijk te gebruiken?**  
+  Ja.
+
+- **Mis je opties (bijv. settings, sensitivity, etc.)?**  
+  Draaisnelheid voelde wat traag, sensitivity slider zou handig zijn.
+
+---
+
+### Audio
+- **Welke rol zou audio moeten spelen in dit spel?**  
+  Audio stond uit tijdens het spelen.
+
+- **Welke soort muziek past het best?**  
+  Niet ingevuld.
+
+- **Wat voor sound effects passen goed?**  
+  Niet ingevuld.
+
+---
+
+### Dialoog
+- **Wat vind je van de dialogen in het spel?**  
+  Fonts vielen soms op (raar), maar dialogen passen goed in de context.
+
+- **Zijn de dialogen duidelijk en begrijpelijk?**  
+  Ja.
+
+- **Helpen de dialogen je om het spel te begrijpen?**  
+  Ja.
+
+- **Voelen de dialogen natuurlijk of geforceerd aan?**  
+  Natuurlijk.
+
+- **Wat miste je in de dialogen?**  
+  Niets.
+
+- **Wat zou je verbeteren aan de dialogen?**  
+  Zou ze zo houden.
+
+---
+
+### Algemene ervaring
+- **Wat vond je het leukste onderdeel?**  
+  Schip verkennen en minigames.
+
+- **Wat vond je het minst leuk?**  
+  Veel lezen (persoonlijk).
+
+- **Zou je dit spel spelen als het af is? Waarom wel/niet?**  
+  Niet echt mijn persoonlijke smaak.
+
+---
+
+### Duidelijkheid van het spel
+- **Vind je het spel duidelijk in het algemeen?**  
+  Ja.
+
+- **Waar raakte je eventueel de draad kwijt?**  
+  Niet echt.
+
+---
+
+### Art
+- **Lijkt de visuele stijl op PS1?**  
+  Ja.
+
+- **Voelt het als de binnenkant van een schip?**  
+  Zeker.
+
+- **Voelt de scaling goed?**  
+  Mag iets groter, trappen voelen wat krap.
+
+- **Wat vind je van het kleurenpalet?**  
+  Iets te fel.
+
+---
+
+### Algemene verbeterpunten
+- **Zijn er nog dingen die je anders zou willen zien in het spel?**  
+  Niet echt.
 
 ### User Stories na deze iteratie
 Clipboard Uitleg
