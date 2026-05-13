@@ -48,6 +48,11 @@ https://github.com/user-attachments/assets/69014b28-2826-440d-81fb-d6f9027a1785
 
 ## User Test: Calvin SB2B
 
+
+https://github.com/user-attachments/assets/0119d1f6-0c9c-455b-83f4-6726980e6e60
+
+
+
 ### Player Movement
 - **Vind je de besturing duidelijk?**  
   Ja.
