@@ -13,6 +13,10 @@ Deze user stories helpen bij het gestructureerd doorontwikkelen van het project 
 
 https://github.com/user-attachments/assets/5fc4aa4b-ac50-46ba-b83b-0c03bfe68745
 
+https://github.com/user-attachments/assets/69014b28-2826-440d-81fb-d6f9027a1785
+
+
+
 
 ## User Test: Chanti Linscheer
 
