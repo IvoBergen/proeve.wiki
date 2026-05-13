@@ -958,6 +958,171 @@ ________________________________________
 •	Zijn er nog algemene verbeterpunten of dingen die je anders zou willen zien in het spel?
 Meer story en gameplay
 
+11-5-2026
+
+User Test Luuk gullewijk 
+
+### 11-05-2026  
+**Naam:** Luuk  
+
+
+
+---
+
+### Eerste indruk
+- **Wat was je eerste indruk van het spel?**  
+  Ziet er een stuk leuker uit en voelt erg levend, ook door de muziek.
+
+- **Wat dacht je dat je moest doen toen je begon?**  
+  Praten met de meneer die er stond.
+
+---
+
+### Controls & Tutorial
+- **Waren de controls duidelijk uitgelegd?**  
+  Ja, heel erg. Alleen de spatiebalk was even onduidelijk, maar dat lag aan mij.
+
+- **Wat was onduidelijk of ontbrak?**  
+  Niks echt.
+
+- **Hoe zou je de uitleg verbeteren?**  
+  De besturing aan het begin tonen of in een laadscherm zetten.
+
+---
+
+### Main Menu
+- **Vind je het main menu overzichtelijk?**  
+  Heel erg goed.
+
+- **Kon je snel vinden wat je zocht?**  
+  Zeker.
+
+---
+
+### Doel van het spel
+- **Was het duidelijk wat je doel is?**  
+  Ja.
+
+- **Zo nee: wat miste er?**  
+  Misschien een iets duidelijker font.
+
+- **Wanneer werd het voor jou wél duidelijk?**  
+  Gewoon door beter te lezen.
+
+---
+
+### Clipboard
+- **Vond je het goed dat aanwijzingen worden opgeslagen op het klembord?**  
+  Niet ingevuld.
+
+- **Was het duidelijk dat je de pagina kon omslaan naar het gok-systeem?**  
+  Niet ingevuld.
+
+---
+
+### Guess System
+- **Begrijp je hoe het guess system werkt?**  
+  Niet ingevuld.
+
+- **Wat vind je van het guess system?**  
+  Niet ingevuld.
+
+- **Zou je een extra bevestiging willen (bijv. “Weet je zeker dat je dit schip wilt raden?”)?**  
+  Niet ingevuld.
+
+- **Wat was onduidelijk of verwarrend?**  
+  Niet ingevuld.
+
+- **Wat vond je leuk eraan?**  
+  Niet ingevuld.
+
+- **Wat zou je veranderen?**  
+  Niet ingevuld.
+
+---
+
+### Pause Menu
+- **Was het pause menu logisch en makkelijk te gebruiken?**  
+  Niet ingevuld.
+
+- **Mis je opties (bijv. settings, sensitivity, etc.)?**  
+  Niet ingevuld.
+
+---
+
+### Audio
+- **Welke rol zou audio moeten spelen in dit spel?**  
+  Niet ingevuld.
+
+- **Welke soort muziek past het beste?**  
+  Niet ingevuld.
+
+- **Wat voor sound effects passen goed?**  
+  Niet ingevuld.
+
+---
+
+### Dialoog
+- **Wat vind je van de dialogen in het spel?**  
+  Niet ingevuld.
+
+- **Zijn de dialogen duidelijk en begrijpelijk?**  
+  Niet ingevuld.
+
+- **Helpen de dialogen je om het spel te begrijpen?**  
+  Niet ingevuld.
+
+- **Voelen de dialogen natuurlijk of geforceerd aan?**  
+  Niet ingevuld.
+
+- **Wat miste je in de dialogen?**  
+  Niet ingevuld.
+
+- **Wat zou je verbeteren aan de dialogen?**  
+  Niet ingevuld.
+
+---
+
+### Algemene ervaring
+- **Wat vond je het leukste onderdeel?**  
+  Niet ingevuld.
+
+- **Wat vond je het minst leuk?**  
+  Niet ingevuld.
+
+- **Zou je dit spel spelen als het af is? Waarom wel/niet?**  
+  Niet ingevuld.
+
+---
+
+### Duidelijkheid van het spel
+- **Vind je het spel duidelijk in het algemeen?**  
+  Niet ingevuld.
+
+- **Waar raakte je eventueel de draad kwijt?**  
+  Niet ingevuld.
+
+---
+
+### Art
+- **Lijkt de visuele stijl op PS1?**  
+  Niet ingevuld.
+
+- **Voelt het als de binnenkant van een schip?**  
+  Niet ingevuld.
+
+- **Voelt de scaling goed?**  
+  Niet ingevuld.
+
+- **Wat vind je van het kleurenpalet?**  
+  Niet ingevuld.
+
+---
+
+### Algemene verbeterpunten
+- **Zijn er nog dingen die je anders zou willen zien in het spel?**  
+  Niet ingevuld.
+
 ### User Stories na deze iteratie
 Clipboard Uitleg
 Als speler wil ik duidelijke uitleg over het clipboard, zodat ik begrijp waar clues en objectives staan.
@@ -986,4 +1151,60 @@ Als speler wil ik sound effects horen bij lopen, knoppen en interacties, zodat a
 Betere Font
 Als speler wil ik een duidelijkere font zien in UI en menu’s, zodat tekst beter leesbaar is.
 
+### Controls Duidelijkheid
+- **User Story:**  
+  Als speler wil ik dat alle controls consistent worden weergegeven (bijv. E vs Enter), zodat ik niet hoef te gokken welke knop ik moet gebruiken.
 
+---
+
+### Start Guidance
+- **User Story:**  
+  Als speler wil ik direct bij het begin een korte introductie of briefing krijgen, zodat ik weet waar ik ben en wat ik moet doen.
+
+---
+
+### Movement Feedback
+- **User Story:**  
+  Als speler wil ik betere feedback wanneer ik tegen muren of objecten aanloop, zodat beweging minder frustrerend voelt.
+
+---
+
+### Lighting & Visibility
+- **User Story:**  
+  Als speler wil ik dat de omgeving beter verlicht is in de beginfase, zodat ik niet meteen verdwaal of niks kan zien.
+
+---
+
+### Interaction Clarity
+- **User Story:**  
+  Als speler wil ik duidelijker zien welke objecten interactable zijn, zodat ik sneller begrijp wat belangrijk is.
+
+---
+
+### Objective Progress Feedback
+- **User Story:**  
+  Als speler wil ik zien hoe ver ik ben in mijn missie, zodat ik weet of ik op de goede weg ben.
+
+---
+
+### Environmental Clarity (Ship Identity)
+- **User Story:**  
+  Als speler wil ik visuele elementen zoals vlaggen, zeezicht of scheepsdetails zien, zodat ik duidelijk herken dat ik op een schip ben.
+
+---
+
+### Settings Expansion
+- **User Story:**  
+  Als speler wil ik meer instellingen zoals sensitivity en graphics opties, zodat ik de game kan aanpassen aan mijn voorkeur.
+
+---
+
+### NPC Role Clarity
+- **User Story:**  
+  Als speler wil ik dat NPC’s duidelijkere rollen of functies hebben, zodat ze niet alleen decoratief voelen.
+
+---
+
+### Tutorial Placement
+- **User Story:**  
+  Als speler wil ik tutorial hints verspreid door de wereld zien in plaats van alleen in menus, zodat ik tijdens het spelen leer wat ik moet doen.
