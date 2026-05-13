@@ -1468,32 +1468,6 @@ https://github.com/user-attachments/assets/b06bc776-af0b-4edf-b3f6-de0bd8090853
   Niet echt.
 
 ### User Stories na deze iteratie
-Clipboard Uitleg
-Als speler wil ik duidelijke uitleg over het clipboard, zodat ik begrijp waar clues en objectives staan.
-
-Guess Page Navigatie
-Als speler wil ik duidelijk zien dat ik pagina’s kan omslaan in het clipboard, zodat ik het guess system kan vinden.
-
-Guess Selection Highlight
-Als speler wil ik een highlight of pijltje zien op mijn keuze in het guess system, zodat ik weet welk schip geselecteerd is.
-
-Guess Confirmation
-Als speler wil ik een bevestigingsscherm krijgen voordat ik een schip raad, zodat ik geen verkeerde keuze maak per ongeluk.
-
-Duidelijker Doel
-Als speler wil ik vanaf het begin weten wat mijn hoofddoel is, zodat ik begrijp waarom ik clues verzamel.
-
-Mini-game Balancing
-Als speler wil ik dat moeilijke mini-games beter gebalanceerd zijn qua tijdslimiet, zodat ze eerlijker aanvoelen.
-
-Achtergrondmuziek
-Als speler wil ik subtiele achtergrondmuziek horen, zodat het schip minder stil aanvoelt.
-
-Sound Effects
-Als speler wil ik sound effects horen bij lopen, knoppen en interacties, zodat acties meer feedback geven.
-
-Betere Font
-Als speler wil ik een duidelijkere font zien in UI en menu’s, zodat tekst beter leesbaar is.
 
 ### Controls Duidelijkheid
 - **User Story:**  
