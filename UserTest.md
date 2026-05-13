@@ -51,6 +51,9 @@ https://github.com/user-attachments/assets/69014b28-2826-440d-81fb-d6f9027a1785
 
 https://github.com/user-attachments/assets/0119d1f6-0c9c-455b-83f4-6726980e6e60
 
+https://github.com/user-attachments/assets/38444f17-a8d2-4c42-8578-7f405dd16494
+
+
 
 
 ### Player Movement
@@ -119,6 +122,16 @@ https://github.com/user-attachments/assets/0119d1f6-0c9c-455b-83f4-6726980e6e60
 
 # Iteratie 2 – Playtests (27-03-2026)
 
+
+https://github.com/user-attachments/assets/5253ee5a-4399-426f-8be1-713859fa0f5c
+
+
+
+https://github.com/user-attachments/assets/46c7f301-b53c-4f99-9d9e-e5eb5eb529b8
+
+
+
+
 ## User Test: Alyssar
 
 ### Player Movement
@@ -161,6 +174,9 @@ https://github.com/user-attachments/assets/0119d1f6-0c9c-455b-83f4-6726980e6e60
 - **Wat zou je willen veranderen?**  
   Niks.
 
+
+
+https://github.com/user-attachments/assets/8098de24-58cf-46c6-a9b1-bd4e4c0c7fce
 
 
 ## User Test: Otis van Amstel
@@ -207,6 +223,230 @@ https://github.com/user-attachments/assets/0119d1f6-0c9c-455b-83f4-6726980e6e60
   Duidelijkere uitleg van inputs.  
   Misschien een pop-up in beeld.
 
+User Tests 09-04-2026
+
+## Davey van dijk 
+
+
+
+https://github.com/user-attachments/assets/604d5bbe-5e04-40de-9d05-dc224635aeb3
+
+
+https://github.com/user-attachments/assets/2f5a6f94-c265-49c4-a73d-19d20249cad0
+
+
+### Eerste indruk
+- **Wat was je eerste indruk van het spel?**  
+  Weinig kleuren.
+
+- **Wat dacht je dat je moest doen toen je begon?**  
+  Niet meteen duidelijk.
+
+
+### Controls & Tutorial
+- **Waren de controls duidelijk uitgelegd?**  
+  Bijna allemaal, alleen ESC en TAB waren niet duidelijk.
+
+- **Wat was onduidelijk of ontbrak?**  
+  Sommige controls.
+
+- **Hoe zou je de uitleg verbeteren?**  
+  Die controls toevoegen in het controls-overzicht.
+
+
+### Main Menu
+- **Vind je het main menu overzichtelijk?**  
+  Ja, ik vind hem duidelijk.
+
+- **Kon je snel vinden wat je zocht?**  
+  Ja, wanneer ik wist wat ik moest doen ging het snel.
+
+
+### Doel van het spel
+- **Was het duidelijk wat je doel is?**  
+  Redelijk duidelijk, maar misschien in het begin beter uitleggen wat het doel is.
+
+- **Zo nee: wat miste er?**  
+  Een duidelijkere uitleg aan het begin.
+
+- **Wanneer werd het voor jou wél duidelijk?**  
+  Toen ik met het personage had gepraat.
+
+
+### Guess System
+- **Begrijp je hoe het guess system werkt?**  
+  Ja.
+
+- **Wat vond je moeilijk of verwarrend?**  
+  Niets, het was duidelijk.
+
+- **Wat vond je leuk eraan?**  
+  Dat het recht voor z’n raap is.
+
+- **Wat zou je veranderen?**  
+  Niets specifieks.
+
+
+### Pause Menu
+- **Was het pause menu logisch en makkelijk te gebruiken?**  
+  Ik heb het menu niet gevonden.
+
+- **Mis je opties? (bijv. settings, sensitivity, etc.)**  
+  Nee, alles staat erin.
+
+
+### Audio
+- **Zou je sound effects of muziek willen?**  
+  Ja, natuurlijk.
+
+- **Wat voor soort audio past volgens jou bij dit spel?**  
+  Spannende muziek en watergeluiden.
+
+
+### Algemene ervaring
+- **Wat vond je het leukste onderdeel?**  
+  Het quest system.
+
+- **Wat vond je het minst leuk?**  
+  Dat ik niet wist wat het doel was.
+
+- **Zou je dit spel spelen als het af is? Waarom wel/niet?**  
+  Ja, want het is grappig om te bedenken welk schip goed of slecht is.
+
+
+### Art
+- **De dingen die een kleur hebben (textures), lijkt het op PS1?**  
+  Ik heb niet veel kleuren gezien.
+
+- **Voelt het als een binnenkant van een schip?**  
+  Een beetje. Je mist nog de zee, maar de ruimtes zien er goed uit.
+
+- **Voelt de scaling goed? Van persoon tot ruimtes? Wat kan er nog toegevoegd of veranderd worden qua art?**  
+  De scaling is goed genoeg. De gangen mogen iets breder, omdat ik vaak tegen muren loop. De deuren zijn ook wat klein.
+
+- **Wat vind je van het water effect?**  
+  Niet gezien.
+
+- **Wat vind je van het filter effect op de camera?**  
+  Bijzonder filter met die stippen.
+
+- **Wat vind je van de characters in het schip?**  
+  Zien er goed uit, maar het is raar dat ze dansen.
+
+
+### Afsluiting
+- **Heb je nog andere feedback of ideeën?**  
+  Geef de dansende poppetjes een normale idle animation.
+
+## UserTest Tom de Jong
+
+https://github.com/user-attachments/assets/73b355c4-896d-411b-924d-2fe6d832d47a
+
+https://github.com/user-attachments/assets/4419eb59-69fb-4941-ba63-b9d9013b606c
+
+### Eerste indruk
+- **Wat was je eerste indruk van het spel?**  
+  Mooie graphics.
+
+- **Wat dacht je dat je moest doen toen je begon?**  
+  Ik had geen idee wat ik moest doen.
+
+
+### Controls & Tutorial
+- **Waren de controls duidelijk uitgelegd?**  
+  Ja, in het menu kan je de controls vinden.
+
+- **Wat was onduidelijk of ontbrak?**  
+  Uitleg en een storyline.
+
+- **Hoe zou je de uitleg verbeteren?**  
+  Elke sectie die je binnenloopt een tekstbox geven.
+
+
+### Main Menu
+- **Vind je het main menu overzichtelijk?**  
+  Ja, en mooi lettertype.
+
+- **Kon je snel vinden wat je zocht?**  
+  Ja.
+
+
+### Doel van het spel
+- **Was het duidelijk wat je doel is?**  
+  Half. Ik kon niet echt een schip vinden, het leken meer op dozen en er was nog geen vlag.
+
+- **Zo nee: wat miste er?**  
+  Een duidelijkere herkenning van de schepen en een vlag.
+
+- **Wanneer werd het voor jou wél duidelijk?**  
+  Toen ik met Chef Willem een interactie deed.
+
+
+### Guess System
+- **Begrijp je hoe het guess system werkt?**  
+  Nee.
+
+- **Wat vond je moeilijk of verwarrend?**  
+  De vlag vinden.
+
+- **Wat vond je leuk eraan?**  
+  Het ontdekken van de map.
+
+- **Wat zou je veranderen?**  
+  Een duidelijke vlag toevoegen.
+
+
+### Pause Menu
+- **Was het pause menu logisch en makkelijk te gebruiken?**  
+  Ja.
+
+- **Mis je opties? (bijv. settings, sensitivity, etc.)**  
+  Graphics- en FPS-settings zouden handig zijn.
+
+
+### Audio
+- **Zou je sound effects of muziek willen?**  
+  Ja.
+
+- **Wat voor soort audio past volgens jou bij dit spel?**  
+  Audio met een 8-bit effect.
+
+
+### Algemene ervaring
+- **Wat vond je het leukste onderdeel?**  
+  De graphics.
+
+- **Wat vond je het minst leuk?**  
+  Dat ik steeds vastliep in muren of objecten.
+
+- **Zou je dit spel spelen als het af is? Waarom wel/niet?**  
+  Wel, omdat het interessant lijkt en erg leuk kan worden als de bugs weg zijn.
+
+
+### Art
+- **De dingen die een kleur hebben (textures), lijkt het op PS1?**  
+  Ja, een beetje.
+
+- **Voelt het als een binnenkant van een schip?**  
+  Nee.
+
+- **Voelt de scaling goed? Van persoon tot ruimtes? Wat kan er nog toegevoegd of veranderd worden qua art?**  
+  Ik voelde me heel erg klein.
+
+- **Wat vind je van het water effect?**  
+  Niet gezien of niet aanwezig.
+
+- **Wat vind je van het filter effect op de camera?**  
+  Heel mooi.
+
+- **Wat vind je van de characters in het schip?**  
+  Daar zou meer verschil in kunnen zitten.
+
+
+### Afsluiting
+- **Heb je nog andere feedback of ideeën?**  
+  Succes met het project!
+
 ## User Stories (na iteratie 2)
 
 ### Camera
@@ -243,12 +483,124 @@ https://github.com/user-attachments/assets/0119d1f6-0c9c-455b-83f4-6726980e6e60
   Als speler wil ik dat de UI er afgewerkt uitziet, zodat de game niet “beta” aanvoelt.  
   **Prioriteit:** Midden
 
+## UserTest Tom de Jong
+
+https://github.com/user-attachments/assets/73b355c4-896d-411b-924d-2fe6d832d47a
+
+https://github.com/user-attachments/assets/4419eb59-69fb-4941-ba63-b9d9013b606c
+
+### Eerste indruk
+- **Wat was je eerste indruk van het spel?**  
+  Mooie graphics.
+
+- **Wat dacht je dat je moest doen toen je begon?**  
+  Ik had geen idee wat ik moest doen.
+
+
+### Controls & Tutorial
+- **Waren de controls duidelijk uitgelegd?**  
+  Ja, in het menu kan je de controls vinden.
+
+- **Wat was onduidelijk of ontbrak?**  
+  Uitleg en een storyline.
+
+- **Hoe zou je de uitleg verbeteren?**  
+  Elke sectie die je binnenloopt een tekstbox geven.
+
+
+### Main Menu
+- **Vind je het main menu overzichtelijk?**  
+  Ja, en mooi lettertype.
+
+- **Kon je snel vinden wat je zocht?**  
+  Ja.
+
+
+### Doel van het spel
+- **Was het duidelijk wat je doel is?**  
+  Half. Ik kon niet echt een schip vinden, het leken meer op dozen en er was nog geen vlag.
+
+- **Zo nee: wat miste er?**  
+  Een duidelijkere herkenning van de schepen en een vlag.
+
+- **Wanneer werd het voor jou wél duidelijk?**  
+  Toen ik met Chef Willem een interactie deed.
+
+
+### Guess System
+- **Begrijp je hoe het guess system werkt?**  
+  Nee.
+
+- **Wat vond je moeilijk of verwarrend?**  
+  De vlag vinden.
+
+- **Wat vond je leuk eraan?**  
+  Het ontdekken van de map.
+
+- **Wat zou je veranderen?**  
+  Een duidelijke vlag toevoegen.
+
+
+### Pause Menu
+- **Was het pause menu logisch en makkelijk te gebruiken?**  
+  Ja.
+
+- **Mis je opties? (bijv. settings, sensitivity, etc.)**  
+  Graphics- en FPS-settings zouden handig zijn.
+
+
+### Audio
+- **Zou je sound effects of muziek willen?**  
+  Ja.
+
+- **Wat voor soort audio past volgens jou bij dit spel?**  
+  Audio met een 8-bit effect.
+
+
+### Algemene ervaring
+- **Wat vond je het leukste onderdeel?**  
+  De graphics.
+
+- **Wat vond je het minst leuk?**  
+  Dat ik steeds vastliep in muren of objecten.
+
+- **Zou je dit spel spelen als het af is? Waarom wel/niet?**  
+  Wel, omdat het interessant lijkt en erg leuk kan worden als de bugs weg zijn.
+
+
+### Art
+- **De dingen die een kleur hebben (textures), lijkt het op PS1?**  
+  Ja, een beetje.
+
+- **Voelt het als een binnenkant van een schip?**  
+  Nee.
+
+- **Voelt de scaling goed? Van persoon tot ruimtes? Wat kan er nog toegevoegd of veranderd worden qua art?**  
+  Ik voelde me heel erg klein.
+
+- **Wat vind je van het water effect?**  
+  Niet gezien of niet aanwezig.
+
+- **Wat vind je van het filter effect op de camera?**  
+  Heel mooi.
+
+- **Wat vind je van de characters in het schip?**  
+  Daar zou meer verschil in kunnen zitten.
+
+
+### Afsluiting
+- **Heb je nog andere feedback of ideeën?**  
+  Succes met het project!
+
+
 # Iteratie 3 – Playtests
 
 **Datum:** 06-05-2026  
 
 
 ## userTest: Nadine Couvée
+
+
 
 Eerste indruk
 •	Wat was je eerste indruk van het spel? 
