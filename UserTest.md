@@ -11,6 +11,9 @@ Deze user stories helpen bij het gestructureerd doorontwikkelen van het project 
 **Datum:** 20-03-2026  
 
 
+https://github.com/user-attachments/assets/5fc4aa4b-ac50-46ba-b83b-0c03bfe68745
+
+
 ## User Test: Chanti Linscheer
 
 ### Player Movement
