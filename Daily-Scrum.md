@@ -1,13 +1,13 @@
 # Daily scrum
 
-Maandag 16/3 
+### Maandag 16/3 
 
 we hebben als gehele groep besproken over wat aanpassingen, en voorbereidingen voor als de interviewers komen. We hebben uiteindelijk aan het einde van de dag gehoord dat wij de marine krijgen.
 
-Dinsdag 17/3 
+### Dinsdag 17/3 
 Nadat dev's klaar waren met hun CGI zijn we met ze allen online op discord gegaan om te bespreken wat we gaan doen bij de marine iedereen gaat 2/3 concepten maken en uitwerking dit zal in Miro staan
 
-Woensdag 18/3
+### Woensdag 18/3
 Als artists geheel gaan we werken aan de concepting en styleguide, en dat zoveel mogelijk af hebben De dev's gaan alle dingen opzetten zoals github, miro, clickup, technical design document en taakverdeling 
 
 Donderdag 19/3
@@ -55,207 +55,261 @@ Stand up algemeen playtest met build
 Ivo 
 - owen interaction met ivos interaction 2 uurtjes
 - usertest en visual test 1 uurtjes
+
 Owen 
-•	owen helpt verder en bespreken wat die moet doen
+- owen helpt verder en bespreken wat die moet doen
+
 Akari 
-•	eerst online toets voor ze hbo tot 12
-•	eerste rader version afmaken hele dag
+- eerst online toets voor ze hbo tot 12
+- eerste rader version afmaken hele dag
+
 Christiaan 
-•	visual sheet 30 minuten
-•	documentation afmaken en controleren 1 uurtjes
-•	examen half uurtje uurtjes weg
+- visual sheet 30 minuten
+- documentation afmaken en controleren 1 uurtjes
+- examen half uurtje uurtjes weg
+
 Noa 
-•	water shader 4 uurtjes
-•	concepten 4 uurtjes
+- water shader 4 uurtjes
+- concepten 4 uurtjes
+
 Filip 
-•	concepten maken 3/4 uurtjes
+- concepten maken 3/4 uurtjes
+
 Lars 
-•	concept maken 2 uurtjes
-•	samen met het groepje wireframe/flowchart?
+- concept maken 2 uurtjes
+- samen met het groepje wireframe/flowchart?
+
 Marissa 
-•	documentatie invullen 2 uurtjes
-•	concepten 4 uurtjes
-•	clickup invullen 1 uurtjes
+- documentatie invullen 2 uurtjes
+- concepten 4 uurtjes
+- clickup invullen 1 uurtjes
 
 23/3 Maandag
 Owen 
-•	basis raden met keuzes 4 uur
-•	documentatie 4 uurtjes
+- basis raden met keuzes 4 uur
+- documentatie 4 uurtjes
+
 Akari 
-•	nieuw werk vinden
+- nieuw werk vinden
+
 Christiaan 
-•	mist zitten tot 12
-12 uur is hij weg 
+- mist zitten tot 12, 12 uur is hij weg 
 
 Noa 
-•	Water shader en dither 3 uur
-•	concept schetsen 3 uurtjes
-tussen 1/2 weg
-
+- Water shader en dither 3 uur
+- concept schetsen 3 uurtjes
+- tussen 1/2 weg
 
 Filip 
-character schetsen 3 uur
-concept schetsen 5 uur
+- character schetsen 3 uur
+- concept schetsen 5 uur
+
 Lars 
-concept schetsen 5 uurtjes
-styleguide verbteren 1 uurtjes
-Marissa 
-documentatie 2 uurtjes
-concepten maken 4 uurtjes
-Allemaal in clickup zetten allemaal 
+- concept schetsen 5 uurtjes
+- styleguide verbteren 1 uurtjes
+- Marissa 
+- documentatie 2 uurtjes
+- concepten maken 4 uurtjes
+- Allemaal in clickup zetten allemaal 
 
 Dinsdag 24-03
 Marissa
-•	schetsen van omgeving en ui
-•	documenteren
+- schetsen van omgeving en ui
+- documenteren
+
 Chris:
-•	Ik ga aan de fog verder
+- Ik ga aan de fog verder
+
 Ivo:
-•	Ik ga proberen de bug van de dialogue te fixen en nog een beetje uitzieken 
+- Ik ga proberen de bug van de dialogue te fixen en nog een beetje uitzieken
+
 Filip:
-•	ik ga verder met de environment schetsen
+- ik ga verder met de environment schetsen
+
 Lars:
-•	verder aan de style guide
-•	persoonlijke documentatie
+- verder aan de style guide
+- persoonlijke documentatie
+
 Owen: 
-•	ik ga de documentatie van de timer en de one way deur documentatie
-•	en nog wat user stories maken
+- ik ga de documentatie van de timer en de one way deur documentatie
+- en nog wat user stories maken
 
 25/03 Stand up:
 opmerking: Noa, Chris afwezig/ziek. 
+
 Owen: 
-•	Font voor de timer toevoegen/importeren, 30 min
-•	Ship movement simuleren, 1u
-•	Documentatie, TBD
+- Font voor de timer toevoegen/importeren, 30 min
+- Ship movement simuleren, 1u
+- Documentatie, TBD
+
 Akari: 
-•	Clipboard systeem, 4u
-•	Clue system refinement, 2u
-•	Documentatie, overige tijd
+- Clipboard systeem, 4u
+- Clue system refinement, 2u
+- Documentatie, overige tijd
+
 Ivo: 
-•	Documentatie, 1u
+- Documentatie, 1u
+
 Artists: Feedback van concepten vragen, bespreken stijl, rollen verdeling
- Filip: 
-•	Persoonlijke documentatie
+
+Filip: 
+- Persoonlijke documentatie
+
 Marissa: 
-•	Documentatie, 2u
+- Documentatie, 2u
+
 Lars: 
-•	Persoonlijke documentatie
+- Persoonlijke documentatie'
+
 26/03:
 Opmerking: Ivo verjaardag!, akari, noa, chris ziek 
 Iedereen: Click up updaten! 
+
 Owen: 
-•	raad systeem uitbereiden, 2u
-•	documentatie raad systeem, 4u
-•	schepen basic info geven
+- raad systeem uitbereiden, 2u
+- documentatie raad systeem, 4u
+- schepen basic info geven
+
 Ivo: 
-•	Npc movement, 2u
-•	akari berichtje sturen, 5min
-•	Documentatie npc movement, 1.5u
+- Npc movement, 2u
+- akari berichtje sturen, 5min
+- Documentatie npc movement, 1.5u
+
 Artist: taken verdeling
- Filip: 
-•	Modelen, dag taak
-•	textures nakijken in unity, 1u
-•	Engels examen
+Filip: 
+- Modelen, dag taak
+- textures nakijken in unity, 1u
+- Engels examen
+
 Lars: 
-•	basis props lijstje, 1u
-•	textures bekijken, 2u
-•	models/schetsen, 4u
+- basis props lijstje, 1u
+- textures bekijken, 2u
+- models/schetsen, 4u
+
 Marissa: 
-•	Documentatie, 2u
-•	Plan van aanpak voor komende week, 1u
-•	Schetsen/iteraties afronden, 2u
-•	Basis models maken, 1u
+- Documentatie, 2u
+- Plan van aanpak voor komende week, 1u
+- Schetsen/iteraties afronden, 2u
+- Basis models maken, 1u
 
 27 maart vrijdag
 Owen 
-•	usertest gedaan met christiaan
-•	clue systeem ana gewerkt
+- usertest gedaan met christiaan
+- clue systeem ana gewerkt
+
 Akari 
-•	clipboard system 4 uurtjes
-•	visual sheets 2 uurtjes
-•	documentatie werken 1/ anderhalf
+- clipboard system 4 uurtjes
+- visual sheets 2 uurtjes
+- documentatie werken 1/ anderhalf
+
 Christiaan 
-•	met owen usertesten 4 personen 1 uurtjes
-•	documentmaken voor contact met klant 30minuten
-•	personlijke documentatie 2 uur
-•	fog erinzetten 2 uurtjes
+- met owen usertesten 4 personen 1 uurtjes
+- documentmaken voor contact met klant 30minuten
+- personlijke documentatie 2 uur
+- fog erinzetten 2 uurtjes
 
 Noa 
-•	dither en water shader verbeteren 4 uurtjes
-•	documentatie 1,5 uur
+- dither en water shader verbeteren 4 uurtjes
+- documentatie 1,5 uur
+
 Filip 
-•	Modellen(background props) tot 13:00
+- Modellen(background props) tot 13:00
+
 Lars 
-•	texture palette 2 uur
-•	modelling props 2 uurtjes
-•	styleguide 2 uur
+- texture palette 2 uur
+- modelling props 2 uurtjes
+- styleguide 2 uur
+
 Marissa 
-•	Doucmentatie 1 uur
-•	props modellen 4 uur
+- Doucmentatie 1 uur
+- props modellen 4 uur
+
 Artists 
-•	algemene bespreking over art
-Akari alles af Christiaan heeft de documentatie niet af gemaakt en de fog er nog niet in de rest wel gedaan Noa Documentatie half af voor de rest alles af Filip alles af Lars alles af Marissa alles af Owen heeft alles af 
+- algemene bespreking over art
+
+Stand down:
+- Akari alles af 
+- Christiaan heeft de documentatie niet af gemaakt en de fog er nog niet in de rest wel gedaan 
+- Noa Documentatie half af voor de rest alles af
+- Filip alles af 
+- Lars alles af 
+- Marissa alles af 
+- Owen heeft alles af 
 
 30 maart:
 Opmerkingen: Noa, Chris te laat 
 Devs: 
-•	Feedback van usertests bekijken en verwerken
+- Feedback van usertests bekijken en verwerken
+
 Owen: 
-•	Usertest in documentatie
+- Usertest in documentatie
+
 Akari: 
-•	Visualsheets, 1.5u
-•	Documentatie, 1u
+- Visualsheets, 1.5u
+- Documentatie, 1u
+
 Ivo: 
-•	VisualSheet, 1u
+- VisualSheet, 1u
+
 Filip: 
-•	Kantine model, dagtaak
+- Kantine model, dagtaak
+
 Lars: 
-•	Naar de brug kijken voor blockout, dagtaak
-•	prullenbak afmaken
+- Naar de brug kijken voor blockout, dagtaak
+- prullenbak afmaken
+
 Marissa: 
-•	Blockout hut afmaken, 1u
-•	Blockout implementeren in unity, 10min
-•	Losse models maken, 4u
-•	Documentatie, 1u
+- Blockout hut afmaken, 1u
+- Blockout implementeren in unity, 10min
+- Losse models maken, 4u
+- Documentatie, 1u
 
 31 maart:
 ivo: 
-•	github checken voor fouten na naming, 1u
-•	userstories checken, 10 min
+- github checken voor fouten na naming, 1u
+- userstories checken, 10 min
 Owen:
-ik ga bezig van alles wat ik tot nu toe heb gemaakt op de readme te zetten
+- ik ga bezig van alles wat ik tot nu toe heb gemaakt op de readme te zetten
 
 1 april
 Ivo 
-•	documentatie
-•	userstorys
-•	dev werk
+- documentatie
+- userstorys
+- dev werk
+
 Akari 
-•	Documentatie helft van de dag
-•	aanpassingen aan de code
+- Documentatie helft van de dag
+- aanpassingen aan de code
+
 Owen 
-•	main level fixen
-•	Documentatie
+- main level fixen
+- Documentatie
+
 Chris 
-•	movement fixen 1 uurtje
-•	documentatie 4 uurtjes
-•	kijken wat er te doen valt
+- movement fixen 1 uurtje
+- documentatie 4 uurtjes
+- kijken wat er te doen valt
+
 Filip 
-•	character models afmaken + rig
-•	textures
-•	documentatie
+- character models afmaken + rig
+- textures
+- documentatie
+
 Noa 
-•	modeling voor de gang 4 uurtjes
-•	shaders 1 uurtjes
-•	documentatie rest van de tijd
+- modeling voor de gang 4 uurtjes
+- shaders 1 uurtjes
+- documentatie rest van de tijd
+
 Lars 
-•	blockout brug
-•	persoonlijke documentatie
+- blockout brug
+- persoonlijke documentatie
+
 Marissa 
-•	documentatie
-•	persona afmaken
-•	models maken
-•	Persoonlijke documentatie
+- documentatie
+- persona afmaken
+- models maken
+- Persoonlijke documentatie
+
 vraag voor marissa -- documentatie doorsturen aan het einde
 
 2 april
