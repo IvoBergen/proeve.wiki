@@ -65,15 +65,7 @@ https://github.com/IvoBergen/proeve/releases/tag/untagged-338e56d51bda350ccf7d
 
 ## Instructions to Play
 
-To run the game correctly, follow these steps:
-
-1. Download and extract the build files  
-2. Locate the folder named `Data`  
-3. Rename it to:  
-
-   **ZeebeeldOperator V0.1_Data**
-
-4. Launch the executable file to start the game
+1. Launch the executable file to start the game
 
 ---
 
