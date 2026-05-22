@@ -1,6 +1,14 @@
 # Scrum
 This page is all about the scrum requirements for the documentation.
 
+- [Scrum](#Scrum)
+  - [Product Backlog](#Product-Backlog)
+  - [Sprint Backlog](#Sprint-Backlog)
+  - [Sprint Planning](#Sprint-Planning)
+  - [Sprint Review](#Sprint-Review)
+  - [Sprint RetroSpective](#Sprint-Retrospective)
+  - [Sprint Refinement](#Sprint-Refinement)
+
 ## Product Backlog
 Link to scrum: https://app.clickup.com/90152356312/v/b/2kyqzjer-1675
 <img width="716" height="748" alt="image" src="https://github.com/user-attachments/assets/5b5e1b98-5eb6-4222-9453-a78d37748964" />
