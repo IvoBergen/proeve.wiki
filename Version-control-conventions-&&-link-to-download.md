@@ -1,4 +1,4 @@
-# 15. Version Control Conventions
+# Version Control Conventions
 
 We agreed as a team to maintain a stable **main build at the end of every sprint**. This ensures that the project always has a working version that reflects the latest completed features.
 
@@ -44,15 +44,6 @@ At the end of every sprint:
 | v0.2 | Core movement + interaction systems | Sprint 2 |
 | v0.3 | Gameplay loop + clue system | Sprint 3 |
 
----
-
-## Screenshots / Builds
-
-_Add images of your Git branches, tags, or builds here._
-
-![Main branch overview](images/main-branch.png)  
-![Version tags](images/version-tags.png)  
-![Sprint build example](images/sprint-build.png)
 
 ---
 
@@ -61,3 +52,33 @@ _Add images of your Git branches, tags, or builds here._
 - Only stable and tested code is allowed in `main`
 - Feature branches should never be directly pushed to `main`
 - Every sprint must end with a working build
+
+Demo / Build
+
+## Build Link
+
+You can download the latest playable build here:
+
+https://github.com/IvoBergen/proeve/releases/tag/untagged-338e56d51bda350ccf7d
+
+---
+
+## Instructions to Play
+
+To run the game correctly, follow these steps:
+
+1. Download and extract the build files  
+2. Locate the folder named `Data`  
+3. Rename it to:  
+
+   **ZeebeeldOperator V0.1_Data**
+
+4. Launch the executable file to start the game
+
+---
+
+## Notes
+
+- Make sure all files stay in the same directory after extraction  
+- If the game does not start, double-check the folder name  
+- Do not move individual files outside the build folder
