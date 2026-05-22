@@ -109,6 +109,7 @@ feedbak na playtest
 ***
 
 ### Sprint 3:
+<img width="651" height="671" alt="image" src="https://github.com/user-attachments/assets/120102e9-cdf8-4e11-9cf7-6a0e44b21b05" />
 
 
 ***
