@@ -1,15 +1,15 @@
 # Table of Contents
 
-- [5. Levels & Structure](#5-levels--structure)
-  - [5.1 Level Structure](#51-level-structure)
-  - [5.2 Difficulty Curve](#52-difficulty-curve)
-  - [5.3 Win/Lose Conditions](#53-winlose-conditions)
+- [Levels & Structure](#levels--structure)
+  - [Level Structure](#level-structure)
+  - [Difficulty Curve](#difficulty-curve)
+  - [Win/Lose Conditions](#winlose-conditions)
 
 ---
 
-# 5. Levels & Structure
+# Levels & Structure
 
-## 5.1 Level Structure
+## Level Structure
 
 The game takes place entirely aboard a single naval ship. Throughout the game, the player explores different areas of the ship to gather clues, interact with crew members, and complete tasks.
 
@@ -19,7 +19,7 @@ The level structure is designed to support exploration and investigation gamepla
 
 ---
 
-## 5.2 Difficulty Curve
+## Difficulty Curve
 
 The game does not contain a traditional difficulty curve because of its short playtime. Instead, the focus is placed on understanding the gameplay mechanics and making correct decisions based on collected information.
 
@@ -27,7 +27,7 @@ As the player progresses, they gain access to more clues and mechanics, which gr
 
 ---
 
-## 5.3 Win/Lose Conditions
+## Win/Lose Conditions
 
 ### Win Condition
 
