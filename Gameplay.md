@@ -42,6 +42,7 @@ The player uses keyboard and mouse controls to navigate and interact with the ga
 | Input | Action |
 |---|---|
 | `WASD` | Movement |
+| `SHIFT`| Sprinting |
 | `Mouse Movement` | Camera control |
 | `E` | Interact |
 | `Left Mouse Button` | Select / Continue dialogue |
