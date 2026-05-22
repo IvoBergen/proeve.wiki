@@ -6,10 +6,12 @@ Het doel hiervan is om inzicht te krijgen in de gebruikerservaring en mogelijke 
 Op basis van deze feedback zijn concrete verbeteringen geformuleerd in de vorm van user stories. 
 Deze user stories helpen bij het gestructureerd doorontwikkelen van het project in volgende iteraties.
 
+### de eerste usertest is een beetje mislukt met filmen maar wij vonden het toch belangrijk om te laten zien omdat wij er nuttige feedback uit hebben gehaald.
+
 ### Iteratie 1 – Playtests
 
 **Datum:** 20-03-2026  
-
+##### de eerste usertest is een beetje mislukt met filmen maar wij vonden het toch belangrijk om te laten zien omdat wij er nuttige feedback uit hebben gehaald.
 
 https://github.com/user-attachments/assets/5fc4aa4b-ac50-46ba-b83b-0c03bfe68745
 
