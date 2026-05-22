@@ -1,6 +1,26 @@
 # 8. Functional Design
 
 ---
+# Table of Contents
+
+## 8. Functional Design
+
+- [8.1 Clipboard System](#81-clipboard-system)  
+- [8.2 Interaction System](#82-interaction-system)  
+- [8.3 Dialogue System](#83-dialogue-system)  
+- [8.4 Movement System](#84-movement-system)  
+- [8.5 Clues System](#85-clues-system)  
+- [8.6 Timer](#86-timer)  
+- [8.7 Guess System](#87-guess-system)  
+- [8.8 NPC Movement](#88-npc-movement)  
+- [8.9 Start Menu](#89-start-menu)  
+- [8.10 GameStateManager](#810-gamestatemanager)  
+- [8.11 Chef Minigame](#811-chef-minigame)  
+- [8.12 Electricity Puzzle Minigame](#812-electricity-puzzle-minigame)  
+- [8.13 Sound Manager](#813-sound-manager)  
+- [8.14 Binoculars](#814-binoculars)  
+- [8.15 Sticky Notes Minigame](#815-sticky-notes-minigame)  
+- [8.16 PlayerCam](#816-playercam)
 
 # 8.1 Clipboard System
 
