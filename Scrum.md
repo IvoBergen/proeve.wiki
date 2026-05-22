@@ -40,35 +40,48 @@ In the final sprint, our main goal was polishing the game and adding the last fe
 
 ## Sprint review
 ### Sprint 1:
+
 Marine:
-Spelling & tekst: De spelling is inconsistent. Gebruik spellcheck of een AI-tool om de tekst te verbeteren. Dit helpt enorm bij een goede eerste indruk. Demo: De demo voelde alsof hij (nog) niet voldoende geplaytest is. Negatieve zelfkritiek: Meerdere teamleden spraken negatief over het project, de performance of hun eigen werk. Nooit jezelf, je werk of je team naar beneden halen. Mensen kunnen zelf een oordeel vormen — negatieve input is niet nodig. Blijf professioneel: Let op je lichaamstaal en kleding tijdens presentaties. Wees je bewust van het beeld dat dit schept van de spreker(s). Prioriteiten: Zorg dat de prioriteiten helder zijn. Gameplay is king. Alleen op een sterke fundering kun je goed verder bouwen. Realistische verwachtingen: Jullie schetsen realistische verwachtingen ten aanzien van de beschikbare tijd — dit is heel goed. Wees specifiek: Als je iets benoemt, laat het dan ook zien. Seeing is believing. Presentatie & animaties: Mixamo-dansjes tijdens het praten over vijandelijke dreiging werkt niet. Gebruik in zulke gevallen een default idle-animatie. Jullie willen dat het publiek jullie serieus neemt. Ship layout: De lay-out van het schip voelt onrealistisch. Schepen zijn doorgaans langwerpig — houd meer rekening met een logische flow. UI: De UI-elementen zijn veelbelovend! Team & rollen: Wie is wie? Hoe zijn de taken en rollen verdeeld? Dit kwam niet duidelijk terug in de presentatie. Level design: Liever meer kamers in plaats van alleen 2 kamers + een gang. Je kunt lineair design prima combineren met extra kamers langs de route. Dit geeft de gameplay meer ademruimte.
+- Spelling & tekst: De spelling is inconsistent. Gebruik spellcheck of een AI-tool om de tekst te verbeteren. Dit helpt enorm bij een goede eerste indruk. 
+- Demo: De demo voelde alsof hij (nog) niet voldoende geplaytest is.
+- Negatieve zelfkritiek: Meerdere teamleden spraken negatief over het project, de performance of hun eigen werk. Nooit jezelf, je werk of je team naar beneden halen. Mensen kunnen zelf een oordeel vormen — negatieve input is niet nodig. 
+- Blijf professioneel: Let op je lichaamstaal en kleding tijdens presentaties. Wees je bewust van het beeld dat dit schept van de spreker(s). 
+- Prioriteiten: Zorg dat de prioriteiten helder zijn. Gameplay is king. Alleen op een sterke fundering kun je goed verder bouwen.
+- Realistische verwachtingen: Jullie schetsen realistische verwachtingen ten aanzien van de beschikbare tijd — dit is heel goed. 
+- Wees specifiek: Als je iets benoemt, laat het dan ook zien. Seeing is believing. 
+- Presentatie & animaties: Mixamo-dansjes tijdens het praten over vijandelijke dreiging werkt niet. Gebruik in zulke gevallen een default idle-animatie. Jullie willen dat het publiek jullie serieus neemt. 
+- Ship layout: De lay-out van het schip voelt onrealistisch. Schepen zijn doorgaans langwerpig — houd meer rekening met een logische flow. 
+- UI: De UI-elementen zijn veelbelovend! Team & rollen: Wie is wie? Hoe zijn de taken en rollen verdeeld? Dit kwam niet duidelijk terug in de presentatie. 
+- Level design: Liever meer kamers in plaats van alleen 2 kamers + een gang. Je kunt lineair design prima combineren met extra kamers langs de route. Dit geeft de gameplay meer ademruimte.
+
 Jullie begonnen direct met de playtest, ik raad aan eerst een korte introductie te geven, ten minste je naam en een kort stukje context over wat we gaan spelen. Iets van een uitgebreider styleboard voor zo'n soort pitch kan nooit kwaad Een van de devs begon te presenteren terwijl hij bijna in een hoekje stond, ik raad hem aan in de toekomst gewoon lekker voorin te komen staan, we bijten echt niet :) Er stonden in de presentatie een aantal normatieve kreten als "verbeteren"/ "beter maken" maar je geeft geen definitie van wat je precies bedoelt met 'beter' Let op je tiepfauten in de prezentatie :)
+
 MA
-Beetje slechte voorbereiding.
-Hoeveel computers zijn er op de evenementen? Hiermee kan je de lengte van je spel onderbouwen.
-Afmetingen duidelijk vooraf uittekenen.
+- Beetje slechte voorbereiding.
+- Hoeveel computers zijn er op de evenementen? Hiermee kan je de lengte van je spel onderbouwen.
+- Afmetingen duidelijk vooraf uittekenen.
 
 ***
 
 
 ### Sprint 2:
 feedback marine 
-•	lettertype kinderachtige
-•	spellings verbeteren
-•	met een blauw uniform heet een floot?
-•	marineers zijn strand en op het schip zijn float
-•	presentative te lang
-•	te lang uitgelegd aan concept
-•	bij het begin an de sprin vertelllen wat je hebt gedaan en wat je niet is gelukt
-•	uniform keuzes = kapitein niet officele correcte kleure ( klintk dat dit okay is )
-•	keycard minigame funky ziet er uit ( voelt klunky en kan beter waneer je goed zit )
-•	dither met roteren
-•	presentative ziet er zeker beter uit en duidelijker
-•	bij het begin zijn er kamers open maar je kan er niet in dat geeft onduidelijkheid( blokeren)
-•	ui gedeelte onduidelijk waneer je moet doorklikken prober datduidelijker te maken met sommige ui puntne
-•	radar punten keuzes met schip beetje onduidelik dat je perongelijk en selectie maakt (wwas niet de bedoeling0
-•	papiertjes verzamelen gaf geen doel naar het einde
-•	mini game met koken beetje onduidelijk
+- lettertype kinderachtige
+- spellings verbeteren
+- met een blauw uniform heet een floot?
+- marineers zijn strand en op het schip zijn float
+- presentative te lang
+- te lang uitgelegd aan concept
+- bij het begin an de sprin vertelllen wat je hebt gedaan en wat je niet is gelukt
+- uniform keuzes = kapitein niet officele correcte kleure ( klintk dat dit okay is )
+- keycard minigame funky ziet er uit ( voelt klunky en kan beter waneer je goed zit )
+- dither met roteren
+- presentative ziet er zeker beter uit en duidelijker
+- bij het begin zijn er kamers open maar je kan er niet in dat geeft onduidelijkheid( blokeren)
+- ui gedeelte onduidelijk waneer je moet doorklikken prober datduidelijker te maken met sommige ui puntne
+- radar punten keuzes met schip beetje onduidelik dat je perongelijk en selectie maakt (wwas niet de bedoeling0
+- papiertjes verzamelen gaf geen doel naar het einde
+- mini game met koken beetje onduidelijk
 
 MA:
 Geen feedback 
