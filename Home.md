@@ -1,4 +1,6 @@
-# Introduction
+# Zeebeeld Operator
+
+## Introduction
 You are a marine radar operator stationed on a naval ship. Your role is to monitor the radar and identify nearby vessels. As the player, you must investigate ships by checking radar signals, observing them through binoculars, and communicating with crew members. By gathering information, you determine whether a ship is hostile or friendly. 
 
 ## Concept & Summary
