@@ -1,13 +1,14 @@
 # Daily scrum
 
-### Maandag 16/3 
+## Sprint 1:
+Maandag 16/3 
 
 we hebben als gehele groep besproken over wat aanpassingen, en voorbereidingen voor als de interviewers komen. We hebben uiteindelijk aan het einde van de dag gehoord dat wij de marine krijgen.
 
-### Dinsdag 17/3 
+Dinsdag 17/3 
 Nadat dev's klaar waren met hun CGI zijn we met ze allen online op discord gegaan om te bespreken wat we gaan doen bij de marine iedereen gaat 2/3 concepten maken en uitwerking dit zal in Miro staan
 
-### Woensdag 18/3
+Woensdag 18/3
 Als artists geheel gaan we werken aan de concepting en styleguide, en dat zoveel mogelijk af hebben De dev's gaan alle dingen opzetten zoals github, miro, clickup, technical design document en taakverdeling 
 
 Donderdag 19/3
@@ -314,52 +315,65 @@ vraag voor marissa -- documentatie doorsturen aan het einde
 
 2 april
 Christiaan 
-•	Ui maken movement
-•	kijken wat gedaan kan worden
+- ui maken movement
+- kijken wat gedaan kan worden
 
 Filip 
-•	characters modelen
+- characters modelen
+
 Ivo 
-•	star scherm maken
-•	Documentatie van maken
+- star scherm maken
+- Documentatie van maken
+
 Noa 
-•	Modellen
-•	documentatie
+- Modellen
+- documentatie
+
 Owen 
-•	event systeem maken scripts van elkaar afmaken
-•	documentatie
+- event systeem maken scripts van elkaar afmaken
+- documentatie
+
 Lars 
-•	verder maken van de personlijke documentatie
-•	blockout
+- verder maken van de personlijke documentatie
+- blockout
+
 Marissa 
-•	moodboard maken ui
-•	items modellen
-•	documentatie
-Akari kan jammer genoeg niks doen vandaag door wifi problemen
+- moodboard maken ui
+- items modellen
+- documentatie
+
+- Akari kan jammer genoeg niks doen vandaag door wifi problemen
 
 7 april:
+
 Ivo: 
-•	ik ga kijken of ik de twee menu scripts samen kan voegen
+- ik ga kijken of ik de twee menu scripts samen kan voegen
+
 Marissa:
-ik ga door aan documentatie en verbeter de tekst wat er al staat
+- ik ga door aan documentatie en verbeter de tekst wat er al staat
+
 Owen: 
-ik heb documentatie gemaakt voor de gamestatemanager en visual sheets maken 
+- ik heb documentatie gemaakt voor de gamestatemanager en visual sheets maken 
+
 Filip:
-ik ga verder met de character txts
+- ik ga verder met de character txts
+
 Lars:
-ik ga een beetje verder aan persoonlijke documentatie
+- ik ga een beetje verder aan persoonlijke documentatie
+
 Akari:
-ik was bezig met persoonlijke documentatie, nu onderweg naar hku :)
+- ik was bezig met persoonlijke documentatie, nu onderweg naar hku :)
 
 8 april:
 Ivo: 
-•	Game build maken(dag)
-•	Menu script samenvoegen(2uur)
-•	documentatie Updaten
+- Game build maken(dag)
+- Menu script samenvoegen(2uur)
+- documentatie Updaten
+
 Marrisa: 
-•	Presentatie powerpoint maken(1 uur)
-•	UI schetsen afmaken(3 uur)
-•	Documentatie verbeteren(2 uur)
+- Presentatie powerpoint maken(1 uur)
+- UI schetsen afmaken(3 uur)
+- Documentatie verbeteren(2 uur)
 Owen: 
 •	Usertest op github zetten(1 uur)
 •	Userstories in documentatie zetten(1.5 uur)
