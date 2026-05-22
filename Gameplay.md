@@ -1,16 +1,16 @@
 # Table of Contents
 
-- [4. Gameplay](#4-gameplay)
-  - [4.1 Core Gameplay Loop](#41-core-gameplay-loop)
-  - [4.2 Mechanics](#42-mechanics)
-  - [4.3 Controls](#43-controls)
-  - [4.4 Progression](#44-progression)
+- [Gameplay](#gameplay)
+  - [Core Gameplay Loop](#core-gameplay-loop)
+  - [Mechanics](#mechanics)
+  - [Controls](#controls)
+  - [Progression](#progression)
 
 ---
 
-# 4. Gameplay
+# Gameplay
 
-## 4.1 Core Gameplay Loop
+## Core Gameplay Loop
 
 The player receives a task, gathers clues, and must determine which ship is hostile before the timer runs out. By exploring the ship, interacting with crew members, and using equipment such as the radar and binoculars, the player collects information that helps identify the correct target.
 
@@ -18,7 +18,7 @@ At the end of the gameplay loop, the player makes a final decision and receives 
 
 ---
 
-## 4.2 Mechanics
+## Mechanics
 
 The gameplay is built around several core mechanics:
 
@@ -33,11 +33,11 @@ These mechanics work together to support investigation and decision-making gamep
 
 ---
 
-## 4.3 Controls
+## Controls
 
 The player uses keyboard and mouse controls to navigate and interact with the game world.
 
-### Controls
+### Controls List
 
 | Input | Action |
 |---|---|
@@ -50,7 +50,7 @@ The player uses keyboard and mouse controls to navigate and interact with the ga
 
 ---
 
-## 4.4 Progression
+## Progression
 
 At the start of the game, the player receives a task list containing the location of the first clue. The player explores the ship, discovers clues, and gradually unlocks more information about nearby vessels. Each clue leads the player to another location or interaction aboard the ship.
 
